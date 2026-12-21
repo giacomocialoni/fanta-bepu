@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<title>Fanta BePu</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#8fe3f5" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#2b2170" media="(prefers-color-scheme:dark)">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Fanta BePu">
+<link rel="apple-touch-icon" href="icone/icona-180.png"><link rel="icon" href="icone/icona-192.png"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="scene">
+<header class="testa band"><h1>Fanta BePu</h1></header>
+<div class="score"><div class="plq"><b id="na">&nbsp;</b><span class="num" id="sa">0</span></div><div class="plq"><b id="nb">&nbsp;</b><span class="num" id="sb">0</span></div></div>
+<p class="lead" id="lead" aria-live="polite">Carico i punti…</p>
+<svg viewBox="130 62 540 300" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+<defs><radialGradient id="cy" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#ffe768"/><stop offset=".55" stop-color="#fdca2f"/><stop offset="1" stop-color="#ee9a12"/></radialGradient><linearGradient id="cw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fcd03a"/><stop offset="1" stop-color="#eda01a"/></linearGradient>
+<g id="cloud"><path d="M-46 14a16 16 0 0 1 4-31a24 24 0 0 1 44-8a19 19 0 0 1 32 12a14 14 0 0 1 6 27Z" fill="var(--cloud)"/></g>
+<path id="foam" d="M-1600 0q20-9 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0V140H-1600Z"/></defs>
+<g class="ry" fill="var(--ray)" id="rays"></g><circle cx="400" cy="196" r="62" fill="var(--sun)"/>
+<g stroke="#b06a1a" stroke-width="4" fill="none" stroke-linecap="round" opacity=".75"><path d="M374 176q7 7 14 0M412 176q7 7 14 0M389 191q11 11 22 0"/></g><g fill="#ff9b7a" opacity=".6"><circle cx="367" cy="190" r="7"/><circle cx="433" cy="190" r="7"/></g>
+<g class="cl"><use href="#cloud" x="250" y="112"/><use href="#cloud" x="-60" y="90"/></g><g class="cl cl2"><use href="#cloud" x="570" y="96"/><use href="#cloud" x="860" y="130"/></g>
+<path d="M-1600 222H2400V330H-1600Z" fill="var(--sea)"/>
+<g class="boat"><path d="M474 212h56q-6 16-18 16h-22q-12 0-16-16Z" fill="#ff6f61"/><path d="M502 208V166q22 16 26 42Z" fill="#fff"/><path d="M498 208V174q-16 14-20 34Z" fill="#ffd84d"/></g>
+<g class="wv2"><use href="#foam" y="240" fill="var(--sea2)"/></g><g class="wv1"><use href="#foam" y="262" fill="var(--foam)"/></g>
+<path d="M-1600 500V276Q400 254 2400 276V500Z" fill="var(--sand)"/>
+<g fill="var(--sand2)"><ellipse cx="400" cy="324" rx="215" ry="12"/><ellipse cx="82" cy="322" rx="86" ry="9"/><ellipse cx="742" cy="322" rx="70" ry="9"/><circle cx="190" cy="346" r="3"/><circle cx="560" cy="350" r="3"/><circle cx="640" cy="336" r="4"/><circle cx="300" cy="352" r="3"/></g>
+<g><path d="M74 322Q84 230 58 150l12-3Q104 230 94 322Z" fill="#b9733a"/><path d="M84 322Q96 230 66 148l4-1Q104 230 94 322Z" fill="#8f5227"/><g fill="#3cb878"><path d="M64 152Q20 104-36 142Q10 134 64 152Z"/><path d="M64 152Q100 96 158 132Q110 128 64 152Z"/><path d="M64 152Q56 90 4 88Q46 108 64 152Z"/></g><g fill="#22935d"><path d="M64 152Q12 144-16 198Q20 166 64 152Z"/><path d="M64 152Q118 142 142 192Q108 164 64 152Z"/><path d="M64 152Q74 96 120 86Q86 110 64 152Z"/></g><circle cx="58" cy="158" r="9" fill="#7a4220"/><circle cx="74" cy="160" r="9" fill="#93552c"/></g>
+<g><path d="M738 322L752 150" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M652 196Q676 116 758 122Q838 130 850 214Q750 178 652 196Z" fill="#ff5d8f"/><path d="M684 190Q704 130 758 122Q742 150 722 188ZM764 190Q770 150 758 122Q804 144 812 202Z" fill="#fff"/><circle cx="758" cy="120" r="6" fill="#ffd84d"/></g>
+<path d="M400 252L440 324H360Z" fill="#ff7d5c"/><path d="M400 252L440 324H408Z" fill="#dd5239"/><path d="M400 292l4 8 9 1-7 6 2 9-8-4-8 4 2-9-7-6 9-1Z" fill="#ffe27a"/>
+<g id="tilt"><rect x="172" y="247" width="456" height="16" rx="8" fill="#38c6b4"/><rect x="172" y="256" width="456" height="7" rx="3.500" fill="#1f9c8d"/><g fill="#fff" opacity=".75"><circle cx="300" cy="252" r="3"/><circle cx="330" cy="252" r="3"/><circle cx="470" cy="252" r="3"/><circle cx="500" cy="252" r="3"/></g><g id="ca"></g><g id="cb"></g></g>
+<circle cx="400" cy="256" r="9" fill="#ffe27a"/><circle cx="400" cy="256" r="4" fill="#dd5239"/>
+<g class="crab"><g transform="translate(176 336)"><path d="M-14 4l-9 6M-11 8l-7 7M14 4l9 6M11 8l7 7M-14-3l-9-8M14-3l9-8" stroke="#d63d3d" stroke-width="3.500" stroke-linecap="round"/><circle cx="-25" cy="-14" r="6" fill="#ff5c5c"/><circle cx="25" cy="-14" r="6" fill="#ff5c5c"/><ellipse rx="17" ry="12" fill="#ff5c5c"/><circle cx="-6" cy="-12" r="4.500" fill="#fff"/><circle cx="6" cy="-12" r="4.500" fill="#fff"/><circle cx="-5" cy="-12" r="2.200" fill="#2a1030"/><circle cx="7" cy="-12" r="2.200" fill="#2a1030"/><path d="M-5 1q5 5 10 0" stroke="#8c1f2f" stroke-width="2.500" fill="none" stroke-linecap="round"/></g></g>
+<g transform="translate(622 334) rotate(-14)"><path d="M0-15l5 10 11 1-8 8 2 11-10-5-10 5 2-11-8-8 11-1Z" fill="#ff9e4f" stroke="#ff9e4f" stroke-width="4" stroke-linejoin="round"/><circle cx="-3" cy="-1" r="1.600" fill="#43204f"/><circle cx="3" cy="-1" r="1.600" fill="#43204f"/></g>
+</svg>
+<div class="bar" style="background:var(--sand)"><div class="seg" id="period" role="group" aria-label="Periodo della classifica"></div></div>
+</div>
+<p class="warn" id="warn" role="status" hidden></p>
+<main class="band">
+<section id="login" class="wide box" hidden><h2>Bentornati!</h2><p class="sub">Entra con la tua email e la tua password. Lo fai una volta sola.</p>
+<form id="flogin"><label>Email<input id="lemail" type="email" autocomplete="username" autocapitalize="none" required></label><label>Password<input id="lpass" type="password" autocomplete="current-password" required></label><p class="sub" id="lmsg" role="alert"></p><div class="row"><button class="go" id="lgo">Entra</button><button type="button" id="lreset">Password dimenticata</button></div></form></section>
+<section id="setup" class="wide" hidden><h2>Chi gioca?</h2><p class="sub">Scrivete i vostri nomi o soprannomi. Si possono cambiare quando volete.</p>
+<form id="fsetup"><div class="duo"><div><span id="fa"></span><label>Primo giocatore<input id="inA" maxlength="24" required autocomplete="off"></label></div><div><span id="fb"></span><label>Secondo giocatore<input id="inB" maxlength="24" required autocomplete="off"></label></div></div><div class="row"><button class="go">Inizia la partita</button></div></form><form id="fimport"><label>Avete già una partita? Scegliete il file dei punti<input id="ifile" type="file" accept="application/json,.json"></label><p class="sub" id="imsg" role="alert"></p></form></section>
+<section class="game" hidden><h2>Chi sei?</h2><div class="who" id="me" role="group" aria-label="Chi sta dando i punti"></div>
+<div class="top what"><h2 id="giveT"></h2><label class="cal">Altro giorno <input type="date" id="day"></label></div>
+<div class="days" id="days" role="group" aria-label="Giorno"></div>
+<p class="sub" id="giveS" style="margin-top:14px"></p><div id="evs"></div></section>
+<section class="game" hidden><h2>Diario</h2><div id="log"></div></section>
+</main>
+<div class="game" hidden><svg class="edge" viewBox="0 0 1200 34" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34V18Q75-4 150 16T300 16 450 16 600 16 750 16 900 16 1050 16 1200 16V34Z" fill="var(--lagoon)"/></svg>
+<section class="band sea"><h2>Chi fa cosa</h2><p class="sub">Quante volte, nel periodo scelto in alto.</p><div id="cmp"></div></section>
+<div style="background:var(--lagoon)"><svg class="edge" viewBox="0 0 1200 34" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34V18Q75-4 150 16T300 16 450 16 600 16 750 16 900 16 1050 16 1200 16V34Z" fill="var(--blush)"/></svg></div>
+<section class="band reg"><div class="top"><h2>Regole</h2><div class="row"><button id="add" class="go">Nuova voce</button><button id="names">Cambia nomi</button><button id="swap">Scambia i pulcini</button></div></div>
+<p class="sub">I punti li decide chi li dà. Tocca una voce per cambiarne nome, icona o valore: i punti già assegnati restano come sono.</p><div class="rules" id="rules"></div><div class="row"><button id="backup">Salva una copia dei punti</button><button id="logout">Esci</button></div></section></div>
+<dialog id="dsure" aria-labelledby="sureT"><div id="sureI"></div><h2 id="sureT">Era sentito?</h2><p class="sub">Vale solo se l'hai sentito davvero. Decidi tu.</p><div class="row"><button class="go" id="sureY"></button><button data-close>No, detto a caso</button></div></dialog>
+<dialog id="dnote" aria-labelledby="noteT"><form id="fnote"><h2 id="noteT"></h2><p class="sub" id="noteS"></p><label id="noteL">Nota<input id="note" maxlength="140" placeholder="Cos'è successo?" autocomplete="off"></label><div class="row"><button class="go" id="noteOk">Salva nota</button><button type="button" id="noteDel">Elimina punti</button><button type="button" data-close>Chiudi</button></div></form></dialog>
+<dialog id="drule" aria-labelledby="ruleT"><form id="frule"><h2 id="ruleT"></h2><label>Nome<input id="rn" maxlength="32" required autocomplete="off"></label><label>Punti, col meno davanti se è un malus<input id="rp" type="text" inputmode="text" pattern="[+\-−]?[0-9]{1,2}" title="Un numero, per esempio 2 oppure -1" required autocomplete="off"></label><fieldset id="icons"></fieldset><label class="chk"><input type="checkbox" id="rc">Chiedi sempre «Era sentito?»</label><div class="row"><button class="go">Salva</button><button type="button" id="ruleDel">Togli voce</button><button type="button" data-close>Chiudi</button></div></form></dialog>
+<div id="toast" role="status" hidden><span id="tface"></span><p id="ttext"></p><button id="undo">Annulla</button></div>
+<script type="module" src="app.js"></script></body></html>

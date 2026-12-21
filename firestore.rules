@@ -1,0 +1,13 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Solo questi due account leggono e scrivono. Scrivi le email vere, in minuscolo,
+    // nella console di Firebase e NON in questo file: il repository è pubblico.
+    function coppia() {
+      return request.auth != null
+        && request.auth.token.email in ['prima@example.com', 'seconda@example.com'];
+    }
+    match /gioco/{id} { allow read, write: if coppia(); }
+    match /mesi/{id} { allow read, write: if coppia(); }
+  }
+}
